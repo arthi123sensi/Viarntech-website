@@ -1,0 +1,16 @@
+# ViarnTech
+
+> ViarnTech is a B2B technology company focused on agentic AI, self-healing platforms and secure multi-cloud engineering (AWS, Azure, Google Cloud). Tagline: Innovate · Automate · Empower.
+
+## Products
+- [AutoHeal](https://viarntech.com/autoheal.html): Self-healing and auto-heal platform for CI/CD pipelines (Jenkins, Azure Pipelines, AWS CodePipeline, GitHub Actions, GitLab CI), Argo CD and Kubernetes, non-Kubernetes VMs, web servers (Nginx, Apache, IIS) and databases (PostgreSQL, MySQL, SQL Server, MongoDB). Connectors plug in and out independently; approval modes: auto-fix, approve first, observe only.
+- [HRMS](https://viarntech.com/hrms.html): End-to-end HR automation with AI agents — JD extraction, sourcing, AI resume screening, interview scheduling, offers, onboarding, attendance, leave, payroll inputs, performance and offboarding.
+- [AI agentic solutions](https://viarntech.com/ai-agents.html): Purpose-built AI agents for existing business problems (IT incident triage, document and invoice processing, support, sales and HR assistants, knowledge assistants). 15+ agentic solutions delivered.
+
+## Services
+- [Services overview](https://viarntech.com/#services): AI agents and automation, website design and development, Google SEO, CRM and ERP solutions, healthcare solutions, cloud web hosting.
+- [Cloud web hosting](https://viarntech.com/#hosting): Secure, highly available hosting on AWS, Azure or Google Cloud with disaster recovery to a second region, automated backups, WAF/DDoS protection, SSL, zero-downtime deployments and 24/7 monitoring.
+- [Cloud, networking and security](https://viarntech.com/#cloud): Zero-trust architecture, IAM, DevSecOps, SIEM/SOC monitoring, vulnerability assessment, compliance readiness (ISO 27001, SOC 2, HIPAA), AI and LLM security.
+
+## Contact
+- [Contact form](https://viarntech.com/#contact)

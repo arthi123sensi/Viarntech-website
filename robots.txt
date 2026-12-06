@@ -1,0 +1,7 @@
+# ViarnTech: search engines and AI assistants (Googlebot, Bingbot, OAI-SearchBot,
+# ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, ...) may read this site.
+User-agent: *
+Allow: /
+Disallow: /serverless/
+
+Sitemap: https://viarntech.com/sitemap.xml
